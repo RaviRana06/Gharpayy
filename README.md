@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gharpayy Dashboard
 
 ## Overview
@@ -59,3 +60,7 @@ npm run dev
 
 The application will launch and you can view it in your browser, typically at `http://localhost:8080` (or another port specified in the terminal output).
 
+=======
+# Gharpayy
+Gharpayy is a modern PG (Paying Guest) reservation platform designed to help users easily find and book PG accommodations. The system allows users to explore available PG rooms, view details, and make reservations in a simple and efficient way.
+>>>>>>> 8b3048f31f998bd059bea5f3665abe15d538c548
